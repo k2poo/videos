@@ -4,47 +4,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Where's the Station?</title>
+<title>English Video Library</title>
 
 <style>
 body {
     font-family: Arial, sans-serif;
-    text-align: center;
     background: #f4f7fb;
     margin: 0;
-    padding: 30px 15px;
+    padding: 25px 15px;
+    text-align: center;
 }
 
 h1 {
     color: #24558a;
-    font-size: 28px;
+    font-size: 30px;
+}
+
+.video-box {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+h2 {
+    color: #24558a;
+    font-size: 22px;
 }
 
 video {
     width: 100%;
-    max-width: 850px;
-    border-radius: 12px;
-    background: #000;
+    border-radius: 10px;
+    background: black;
 }
 
 p {
     color: #555;
-    font-size: 16px;
 }
 </style>
 </head>
 
 <body>
 
-<h1>Where's the Station?</h1>
+<h1>English Video Library</h1>
+<p>Choose a video and enjoy learning English!</p>
 
-<p>Watch the video!</p>
-
+<div class="video-box">
+<h2>1. Where's the Station?</h2>
 <video controls playsinline preload="metadata">
-    <source src="Wheres%20the%20station%20sub.mp4"
-            type="video/mp4">
-    Your browser does not support video playback.
+<source src="Wheres%20the%20station%20sub.mp4"
+type="video/mp4">
 </video>
+</div>
+
+<div class="video-box">
+<h2>2. A Bright New Hello</h2>
+<video controls playsinline preload="metadata">
+<source src="A%20Bright%20New%20Hello.mp4"
+type="video/mp4">
+</video>
+</div>
+
+<div class="video-box">
+<h2>3. Summer Painted Blue</h2>
+<video controls playsinline preload="metadata">
+<source src="SummerPaintedBluewithSubtitles.mp4"
+type="video/mp4">
+</video>
+</div>
 
 <p>Enjoy learning English!</p>
 
